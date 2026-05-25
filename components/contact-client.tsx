@@ -30,7 +30,7 @@ export function ContactClient() {
     setIsLoading(true)
     
     try {
-      const response = await fetch('http://localhost:8080/api/v1/feedbacks', {
+      const response = await fetch('https://golangkodingakademi-muhamadrizki283629-iwo5zm3i.leapcell.dev/api/v1/feedbacks', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
